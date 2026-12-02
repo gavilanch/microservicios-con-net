@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Catalogo.API/Catalogo.API.csproj" />
+  <Project Path="Pedidos.API/Pedidos.API.csproj" />
+</Solution>
