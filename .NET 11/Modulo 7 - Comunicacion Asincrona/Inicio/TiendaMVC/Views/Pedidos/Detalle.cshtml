@@ -1,0 +1,28 @@
+﻿@using TiendaMVC.DTOs
+@model PedidoDto
+
+<h1>Detalle del pedido</h1>
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">
+            Pedido #@Model.Id
+        </h5>
+
+        <p>
+            <strong>Estado:</strong>
+            @Model.Estado
+        </p>
+
+        <p>
+            <strong>Fecha de creación:</strong>
+            @Model.FechaCreacion.ToLocalTime().ToString("g")
+        </p>
+
+        <a asp-controller="Productos"
+           asp-action="Index"
+           class="btn btn-primary">
+            Volver al catálogo
+        </a>
+    </div>
+</div>
