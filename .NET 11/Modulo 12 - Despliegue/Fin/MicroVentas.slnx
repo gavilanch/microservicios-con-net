@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="AppHost1/AppHost1.csproj" Id="dab1b082-6eb4-4193-8499-749dff6f5dd7" />
+  <Project Path="Catalogo.API/Catalogo.API.csproj" />
+  <Project Path="ContratosIntegracion/ContratosIntegracion.csproj" Id="725b9ccb-ef3a-4465-9948-75613ab2206c" />
+  <Project Path="Gateway/Gateway.csproj" Id="69ee959a-f1a3-44cc-a0b5-d54039e94974" />
+  <Project Path="Inventario.API/Inventario.API.csproj" Id="bea049d4-52b4-43c1-a417-09b48b769da4" />
+  <Project Path="Mensajeria.Saga/Mensajeria.Saga.csproj" Id="160f0dc0-c72b-4a5e-8b09-51fad2ca2116" />
+  <Project Path="Notificaciones/Notificaciones.csproj" Id="3fb1d0ed-321e-4b07-bb0a-836282d79454" />
+  <Project Path="Pagos.API/Pagos.API.csproj" Id="b7a0b050-b37b-4cb9-a09b-d0a5467b8fdc" />
+  <Project Path="Pedidos.API/Pedidos.API.csproj" />
+  <Project Path="SagaPedidos.Functions/SagaPedidos.Functions.csproj" Id="41ce9b63-c211-4cf7-ad50-bc650a1e3512" />
+  <Project Path="ServiceDefaults1/ServiceDefaults1.csproj" Id="c7778c18-b407-45d2-bf3b-ab5b0aff12d0" />
+  <Project Path="TiendaMVC/TiendaMVC.csproj" />
+</Solution>

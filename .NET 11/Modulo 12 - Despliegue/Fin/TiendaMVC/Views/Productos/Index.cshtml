@@ -1,0 +1,42 @@
+﻿@using TiendaMVC.DTOs
+@model List<ProductoDto>
+
+<h1>Catálogo de productos</h1>
+
+<div class="row">
+    @foreach (var producto in Model)
+    {
+        <div class="col-md-4 mb-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        @producto.Nombre
+                    </h5>
+
+                    <p class="card-text">
+                        @producto.Descripcion
+                    </p>
+
+                    <p class="fw-bold">
+                        @producto.Precio.ToString("N2")
+                    </p>
+
+                    <form asp-controller="Carrito"
+                          asp-action="Agregar"
+                          method="post">
+
+                        <input type="hidden"
+                               name="productoId"
+                               value="@producto.Id" />
+
+                        <button type="submit"
+                                class="btn btn-primary">
+                            Agregar al carrito
+                        </button>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    }
+</div>
